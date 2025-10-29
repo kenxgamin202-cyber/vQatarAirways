@@ -6,97 +6,23 @@
   <title>vQatar Airways | Virtual Airline</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
   <style>
-    body {
-      margin: 0;
-      font-family: 'Inter', sans-serif;
-      background-color: #f5f5f5;
-      color: #333;
-    }
-    header {
-      background: linear-gradient(90deg, #56042C, #8B1538);
-      color: white;
-      padding: 1rem 2rem;
-      text-align: center;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 1rem;
-      font-weight: 600;
-    }
-    nav a:hover {
-      text-decoration: underline;
-    }
-    section {
-      padding: 2rem;
-      max-width: 900px;
-      margin: auto;
-      background: white;
-      margin-bottom: 1rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    }
-    footer {
-      text-align: center;
-      padding: 1rem;
-      background: #222;
-      color: white;
-      font-size: 0.9rem;
-    }
-    iframe {
-      width: 100%;
-      border: none;
-      border-radius: 8px;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 1rem;
-    }
-    table, th, td {
-      border: 1px solid #ddd;
-    }
-    th, td {
-      padding: 0.5rem;
-      text-align: left;
-    }
-    th {
-      background-color: #56042C;
-      color: white;
-    }
-    .fleet-images {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1rem;
-      margin-top: 1rem;
-    }
-    .fleet-images img {
-      width: 100%;
-      border-radius: 8px;
-    }
-    form label {
-      display: block;
-      margin: 0.5rem 0 0.2rem;
-    }
-    form input {
-      width: 100%;
-      padding: 0.4rem;
-      margin-bottom: 0.8rem;
-      border-radius: 4px;
-      border: 1px solid #ccc;
-    }
-    form button {
-      background-color: #56042C;
-      color: white;
-      border: none;
-      padding: 0.6rem 1.2rem;
-      border-radius: 4px;
-      cursor: pointer;
-      font-weight: 600;
-    }
-    form button:hover {
-      background-color: #8B1538;
-    }
+    body { margin: 0; font-family: 'Inter', sans-serif; background-color: #f5f5f5; color: #333; }
+    header { background: linear-gradient(90deg, #56042C, #8B1538); color: white; padding: 1rem 2rem; text-align: center; }
+    nav a { color: white; text-decoration: none; margin: 0 1rem; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 2rem; max-width: 900px; margin: auto; background: white; margin-bottom: 1rem; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    footer { text-align: center; padding: 1rem; background: #222; color: white; font-size: 0.9rem; }
+    iframe { width: 100%; border: none; border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    table, th, td { border: 1px solid #ddd; }
+    th, td { padding: 0.5rem; text-align: left; }
+    th { background-color: #56042C; color: white; }
+    .fleet-images { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .fleet-images img { width: 100%; border-radius: 8px; }
+    form label { display: block; margin: 0.5rem 0 0.2rem; }
+    form input { width: 100%; padding: 0.4rem; margin-bottom: 0.8rem; border-radius: 4px; border: 1px solid #ccc; }
+    form button { background-color: #56042C; color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 4px; cursor: pointer; font-weight: 600; }
+    form button:hover { background-color: #8B1538; }
   </style>
 </head>
 <body>
@@ -116,12 +42,11 @@
 
   <section id="about">
     <h2>About vQatar Airways</h2>
-    <p>Welcome to <strong>vQatar Airways</strong> — a premier virtual airline inspired by the excellence of Qatar Airways. We bring together flight simulation enthusiasts worldwide to recreate realistic, enjoyable, and educational operations using Microsoft Flight Simulator, X‑Plane, and more.</p>
+    <p>Welcome to <strong>vQatar Airways</strong> — a premier virtual airline inspired by the excellence of Qatar Airways. We bring together flight simulation enthusiasts worldwide to recreate realistic, enjoyable, and educational operations.</p>
   </section>
 
-  <section id="fleet" class="fleet">
+  <section id="fleet">
     <h2>Our Fleet</h2>
-    <p>Our virtual fleet mirrors Qatar Airways' modern aircraft lineup:</p>
     <ul>
       <li>Airbus A320neo</li>
       <li>Airbus A320</li>
@@ -133,9 +58,8 @@
     </ul>
     <div class="fleet-images">
       <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Airbus_A320_Qatar_Airways.jpg" alt="A320">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Airbus_A320_Qatar_Airways.jpg" alt="A320neo">
       <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Airbus_A330-300_Qatar_Airways.jpg" alt="A330‑300">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Qatar_Airways_A350-1000_A7-ANA.jpg" alt="A350‑900/1000">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Qatar_Airways_A350-1000_A7-ANA.jpg" alt="A350">
       <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Boeing_787-9_Qatar_Airways.jpg" alt="B787">
       <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Boeing_777-300ER_Qatar_Airways.jpg" alt="B777">
     </div>
@@ -143,12 +67,12 @@
 
   <section id="routes">
     <h2>Our Routes</h2>
-    <p>We operate virtual routes across the globe, connecting Doha (OTHH) with destinations like London, New York, Singapore, and Sydney. Pilots can book and fly these routes using our dispatch system or flight tracking tools like <strong>vAMSYS</strong> or <strong>phpVMS</strong>.</p>
+    <p>We operate virtual routes connecting Doha with destinations worldwide. Pilots can book and fly these routes using our dispatch system or flight tracking tools.</p>
   </section>
 
   <section id="pilots">
     <h2>Pilot Community</h2>
-    <p>Join our growing community of passionate sim pilots! Whether you’re new to flight simulation or a veteran captain, vQatar Airways offers training programs, events, and a professional flying environment.</p>
+    <p>Join our community of passionate sim pilots! We offer training, events, and a professional flying environment.</p>
   </section>
 
   <section id="apply">
@@ -161,16 +85,12 @@
     <form id="pirepForm">
       <label>Pilot ID:</label>
       <input type="text" id="pilot" required>
-
       <label>From:</label>
       <input type="text" id="from" required>
-
       <label>To:</label>
       <input type="text" id="to" required>
-
       <label>Aircraft:</label>
       <input type="text" id="aircraft" required>
-
       <button type="submit">Submit PIREP</button>
     </form>
   </section>
@@ -194,12 +114,12 @@
 
   <section id="contact">
     <h2>Contact Us</h2>
-    <p>Reach us via email: <a href="mailto:join@vqatarairways.com">join@vqatarairways.com</a></p>
-    <p>Or visit our Discord server for pilot chat and support.</p>
+    <p>Email: <a href="mailto:join@vqatarairways.com">join@vqatarairways.com</a></p>
+    <p>Join our Discord server for pilot chat and support.</p>
   </section>
 
   <footer>
-    © 2025 vQatar Airways Virtual Airline | Flight Simulation Only
+    © 2025 vQatar Airways Virtual Airline | Flight Simulation Only
   </footer>
 
   <!-- Flight Tracker Script -->
@@ -207,7 +127,7 @@
   <script>
     window.onload = function() {
       Tabletop.init({
-        key: 'YOUR_PUBLISHED_GOOGLE_SHEET_URL', // Replace with your Google Sheet URL
+        key: 'YOUR_PUBLISHED_GOOGLE_SHEET_URL', // <-- REPLACE with your published Google Sheet URL
         callback: function(data) {
           let tbody = document.querySelector("#trackerTable tbody");
           data.forEach(row => {
@@ -220,7 +140,7 @@
       });
     }
   </script>
-  
+
   <!-- PIREP Form Script -->
   <script src="script.js"></script>
 </body>
