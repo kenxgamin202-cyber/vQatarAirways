@@ -74,6 +74,29 @@
       width: 100%;
       border-radius: 8px;
     }
+    form label {
+      display: block;
+      margin: 0.5rem 0 0.2rem;
+    }
+    form input {
+      width: 100%;
+      padding: 0.4rem;
+      margin-bottom: 0.8rem;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    form button {
+      background-color: #56042C;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    form button:hover {
+      background-color: #8B1538;
+    }
   </style>
 </head>
 <body>
@@ -135,8 +158,21 @@
 
   <section id="pirep">
     <h2>Submit Your PIREP</h2>
-    <!-- Replace this link with your own Google PIREP Form Embed -->
-    <iframe src="YOUR_PIREP_GOOGLE_FORM_LINK" height="800">Loading…</iframe>
+    <form id="pirepForm">
+      <label>Pilot ID:</label>
+      <input type="text" id="pilot" required>
+
+      <label>From:</label>
+      <input type="text" id="from" required>
+
+      <label>To:</label>
+      <input type="text" id="to" required>
+
+      <label>Aircraft:</label>
+      <input type="text" id="aircraft" required>
+
+      <button type="submit">Submit PIREP</button>
+    </form>
   </section>
 
   <section id="tracker">
@@ -171,7 +207,7 @@
   <script>
     window.onload = function() {
       Tabletop.init({
-        key: 'YOUR_PUBLISHED_GOOGLE_SHEET_URL', // Paste your Google Sheet link here
+        key: 'YOUR_PUBLISHED_GOOGLE_SHEET_URL', // Replace with your Google Sheet URL
         callback: function(data) {
           let tbody = document.querySelector("#trackerTable tbody");
           data.forEach(row => {
@@ -183,7 +219,9 @@
         simpleSheet: true
       });
     }
-  </script src="script.js"></script>
-
+  </script>
+  
+  <!-- PIREP Form Script -->
+  <script src="script.js"></script>
 </body>
 </html>
